@@ -1,3 +1,5 @@
+## Spec
+
 [Element: gpx](https://www.topografix.com/GPX/1/1/#element_gpx) **+**
 
 [Complex Type: gpxType](https://www.topografix.com/GPX/1/1/#type_gpxType) **+**
@@ -27,3 +29,16 @@
 [Complex Type: ptsegType](https://www.topografix.com/GPX/1/1/#type_ptsegType)
 
 [Complex Type: boundsType](https://www.topografix.com/GPX/1/1/#type_boundsType)
+
+## Extensions
+Garmin
+[Garmin](https://www8.garmin.com/xmlschemas/GpxExtensions/v3/GpxExtensionsv3.xsd)
+
+Surface
+`<gpxtpx:Extensions>`
+    `<surface>asphalt</surface>`
+`</gpxtpx:Extensions>`
+
+Speed
+`<gpxtpx:TrackPointExtension>`
+            `<gpxtpx:speed>2.21</gpxtpx:speed>`
