@@ -1,6 +1,6 @@
 [Element: gpx](https://www.topografix.com/GPX/1/1/#element_gpx) **+**
 
-[Complex Type: gpxType](https://www.topografix.com/GPX/1/1/#type_gpxType)
+[Complex Type: gpxType](https://www.topografix.com/GPX/1/1/#type_gpxType) **+**
 
 [Complex Type: metadataType](https://www.topografix.com/GPX/1/1/#type_metadataType)
 
