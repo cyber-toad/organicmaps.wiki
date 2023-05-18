@@ -31,7 +31,7 @@
 [Complex Type: boundsType](https://www.topografix.com/GPX/1/1/#type_boundsType)
 
 ## Extensions
-Garmin
+Garmin https://github.com/organicmaps/organicmaps/issues/624#issuecomment-1229267919
 [Garmin](https://www8.garmin.com/xmlschemas/GpxExtensions/v3/GpxExtensionsv3.xsd)
 
 Surface
@@ -42,3 +42,18 @@ Surface
 Speed
 `<gpxtpx:TrackPointExtension>`
             `<gpxtpx:speed>2.21</gpxtpx:speed>`
+
+Track colors https://github.com/organicmaps/organicmaps/issues/624#issuecomment-1147630453
+`<trk>`
+    `<name>new</name>`
+    `<type>Cycling</type>`
+    `<extensions>`
+        `<gpx_style:line>`
+        `<color>0433ff</color>`
+        `</gpx_style:line>`
+    `</extensions>`
+
+Timestamsp and elevation  https://github.com/organicmaps/organicmaps/issues/624#issuecomment-902203363 (see ele and time tags https://www.topografix.com/GPX/1/1/)
+
+Garmin icons: https://github.com/organicmaps/organicmaps/issues/624#issuecomment-1080047753
+
