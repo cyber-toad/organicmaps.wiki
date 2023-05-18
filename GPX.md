@@ -1,3 +1,7 @@
+## Todo for initial release
+1. Colors mapped to KML
+2. rteType element of GPX schema
+
 ## Spec
 
 [Element: gpx](https://www.topografix.com/GPX/1/1/#element_gpx) **+**
